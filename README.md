@@ -3,6 +3,8 @@
 **Course:** WIA2006 Systems Analysis and Design (OCC 2)  
 **Team:** A Good Company — Faculty of Computer Science & Information Technology (FCSIT), Universiti Malaya  
 **Lead Programmer:** Jonathan Sia Shao Yang  
+**Live Website:** [https://fcsit-connect.vercel.app](https://fcsit-connect.vercel.app)  
+**GitHub Repository:** [https://github.com/JSSY108/fcsit-connect](https://github.com/JSSY108/fcsit-connect)  
 **Figma UI/UX Prototype:** [SAD-ASSIGNMENT (by Yew Lienn)](https://www.figma.com/design/7nPK19rxMo1J2aVzIuuWZu/SAD-ASSIGNMENT?node-id=0-1)
 
 ---
