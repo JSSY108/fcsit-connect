@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "Roboto Mono", ui-monospace, monospace;
+
+  --color-navy-950: #07051a;
+  --color-navy-900: #1b1045;
+  --color-navy-800: #20144e;
+  --color-brand-purple: #6d28d9;
+  --color-brand-violet: #7e22ce;
+  --color-brand-lavender: #e9d5ff;
+  --color-brand-lime: #a3e635;
+  --color-brand-lime-soft: #d1f39a;
+  --color-brand-lime-dark: #537c11;
+  --color-canvas: #f1f4f7;
+  --color-canvas-tint: #edf4fc;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: #020617;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 82% 20%, rgba(168, 85, 247, 0.32), transparent 46%),
+              radial-gradient(circle at 12% 90%, rgba(163, 230, 53, 0.16), transparent 44%),
+              linear-gradient(135deg, #07051a 0%, #1b1045 55%, #2d1466 100%);
+}
+
+.poster-hackathon {
+  background: radial-gradient(circle at 85% 20%, rgba(163, 230, 53, 0.35), transparent 45%),
+              linear-gradient(135deg, #07051a 0%, #4c1d95 60%, #7e22ce 100%);
+}
+
+.poster-workshop {
+  background: radial-gradient(circle at 80% 15%, rgba(168, 85, 247, 0.4), transparent 45%),
+              linear-gradient(135deg, #1b1045 0%, #6d28d9 65%, #3b0764 100%);
+}
+
+.poster-talk {
+  background: radial-gradient(circle at 20% 80%, rgba(163, 230, 53, 0.25), transparent 50%),
+              linear-gradient(135deg, #0f172a 0%, #1e1b4b 55%, #4338ca 100%);
+}
+
+.poster-activity {
+  background: radial-gradient(circle at 80% 80%, rgba(163, 230, 53, 0.35), transparent 48%),
+              linear-gradient(135deg, #1b1045 0%, #8f173d 65%, #4c1d95 100%);
+}
